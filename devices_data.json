@@ -1,22 +1,22 @@
 [
     {   
-        "id": "motion_sensor_1", 
+        "id": "motion_sensor", 
         "group": "sensor", 
         "MotionService": {"State": "0/1"}
     },
     {
-        "id": "light_actuator_1", 
+        "id": "light_actuator", 
         "group": "actuator", 
         "LightService": {"Status": "ON/OFF"}
     },
     {
-        "id": "temp_sensor_1", 
+        "id": "temp_sensor", 
         "group": "sensor", 
         "TempService": {"Value": "-20~50"}
     },
     {
-        "id": "window_actuator_1", 
+        "id": "window_actuator", 
         "group": "actuator", 
-        "WindowService": {"State": "OPEN/CLOSED"}
+        "WindowService": {"Status": "OPEN/CLOSED"}
     }
 ]
